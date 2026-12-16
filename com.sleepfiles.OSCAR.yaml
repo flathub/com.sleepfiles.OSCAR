@@ -39,8 +39,8 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/CrimsonNape/OSCAR-SQL.git
-        tag: v2.1.1
-        commit: 4f14624616d62c6986788417bc5c519c807a7ade
+        tag: v2.2.0
+        commit: 60c553ba3028ad33ff22b394b4350ec0fb317e29
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
