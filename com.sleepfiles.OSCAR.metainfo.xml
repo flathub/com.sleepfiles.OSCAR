@@ -42,6 +42,20 @@
 	<update_contact>erico.mendonca@gmail.com</update_contact>
 	<!--<translation type="qt">/usr/share/OSCAR/Translations</translation> -->
 	<releases>
+		<release version="2.2.0" date="2026-12-16">
+			<description>
+				<p>New Modern interface, Insights and more devices.</p>
+				<ul>
+					<li>New Modern user interface with full Light and Dark mode support (the Classic interface is still available)</li>
+					<li>New Insights page that looks for changes and trends of interest (experimental)</li>
+					<li>Support for Löwenstein Prisma VENT 40 and PrismaCR, BMC G3X P5 B20A Plus, and Contec CMS-RS01 oximeters</li>
+					<li>Viatom/Wellue, EMAY and Contec oximeters can download over a direct cable or Bluetooth LE, and oximeter CSV files can be imported</li>
+					<li>New 30-60-90 day Statistics report, Combined PDF Report, and a search box in Preferences</li>
+					<li>Many fixes in the ResMed, BMC, Yuwell, Resvent, Weinmann and Sefam loaders, backup and restore, and the Statistics page</li>
+				</ul>
+			</description>
+			<url type="details">https://gitlab.com/CrimsonNape/OSCAR-SQL/-/blob/v2.2.0/Htmldocs/release_notes.html</url>
+		</release>
 		<release version="2.1.1" date="2026-10-31">
 			<description>
 				<p>New devices, oximetry improvements and many fixes.</p>
